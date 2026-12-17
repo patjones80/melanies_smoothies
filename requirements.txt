@@ -1,0 +1,21 @@
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    meta:
+      use_mixins:
+        - streamlit_shared
+    identifier:
+      name: FC7MVEBPFK8W0RNL
+      database: SMOOTHIES
+      schema: PUBLIC
+mixins:
+  streamlit_shared:
+    artifacts:
+      - pyproject.toml
+      - smoothie_order_form.py
+      - .streamlit/config.toml
+    title: Custom Smoothie Order Form
+    query_warehouse: COMPUTE_WH
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: smoothie_order_form.py
